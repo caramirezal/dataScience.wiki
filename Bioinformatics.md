@@ -2,6 +2,8 @@
 
 * [Genetics online course](http://grunwaldlab.github.io/Population_Genetics_in_R/Authors.html). Written by Niklaus J. Grünwald and collaborators at Oregon State University.
 
+* [1000 genomes AF calculation for a population](https://adairama.wordpress.com/2017/05/12/download-1000-genomes-phase3-and-calculate-allele-frequencies/) tutorial by Adaikalavan Ramasamy. Dowloading data from 1000 genomes and calculating allele frequencies explained in details.
+
 ### Tools
 
 * [VCFtools documentation](http://vcftools.sourceforge.net/documentation.html) Allele frequency calculation, LD, converting VCF to plink formats and other related topics.
