@@ -4,6 +4,8 @@
 
 * [1000 genomes AF calculation for a population](https://adairama.wordpress.com/2017/05/12/download-1000-genomes-phase3-and-calculate-allele-frequencies/) tutorial by Adaikalavan Ramasamy. Dowloading data from 1000 genomes and calculating allele frequencies explained in details.
 
+* [QTL Nature Review](https://www.nature.com/scitable/topicpage/quantitative-trait-locus-qtl-analysis-53904) Quatitative Trait Locus tutorial.
+
 ### Tools
 
 * [VCFtools documentation](http://vcftools.sourceforge.net/documentation.html) Allele frequency calculation, LD, converting VCF to plink formats and other related topics.
