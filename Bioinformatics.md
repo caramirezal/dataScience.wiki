@@ -13,3 +13,5 @@
 * [PLINK](http://zzz.bwh.harvard.edu/plink/dataman.shtml) one of the best tools for genetic analysis.
 
 * [R/qtl](http://www.rqtl.org/tutorials/) R package that performs QTL analysis.
+
+* [GTEx](http://eqtl.rc.fas.harvard.edu/eqtlbrowser/links.html) Database of Quantitative Trait Locus (QTL) for tissue expression information. Check out its R interface [Grex](https://cran.r-project.org/web/packages/grex/vignettes/grex.html).
