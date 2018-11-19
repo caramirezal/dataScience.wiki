@@ -8,7 +8,7 @@
 
 ### Tools
 
-* [VCFtools documentation](http://vcftools.sourceforge.net/documentation.html) Allele frequency calculation, LD, converting VCF to plink formats and other related topics.
+* [VCFtools documentation](http://vcftools.sourceforge.net/documentation.html) Allele frequency calculation, LD, converting VCF to plink formats and other related topics. [Last releases](https://github.com/vcftools/vcftools/releases).
 
 * [BEDOPS](https://bedops.readthedocs.io/en/latest/) For management and analysis of genomics files data.
 
