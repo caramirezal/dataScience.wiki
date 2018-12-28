@@ -22,7 +22,7 @@
 
 * [PRSice](https://choishingwan.github.io/PRSice/) conducts poligenic risk scores modelling. 
 
-* [TwoSampleMR](https://github.com/MRCIEU/TwoSampleMR) is a poligenic score risk tool for modelling.
+* [TwoSampleMR](https://github.com/MRCIEU/TwoSampleMR) is a poligenic score risk tool for modelling. [Here](https://mrcieu.github.io/TwoSampleMR/), you can find detailed documentation.
 
 ### Academic and research topics
 
