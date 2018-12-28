@@ -18,6 +18,8 @@
 
 * [GTEx](http://eqtl.rc.fas.harvard.edu/eqtlbrowser/links.html) Database of Quantitative Trait Locus (QTL) for tissue expression information. Check out its R interface [Grex](https://cran.r-project.org/web/packages/grex/vignettes/grex.html).
 
+* [karyoploteR](https://bioconductor.org/packages/release/bioc/vignettes/karyoploteR/inst/doc/karyoploteR.html) perform plotting of karyograms.
+
 ### Academic and research topics
 
 * [Tips for starting a PhD](https://www.nature.com/articles/d41586-018-07332-x) without getting nuts. Written by Lucy A. Taylor.
