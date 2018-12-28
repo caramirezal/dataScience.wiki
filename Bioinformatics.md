@@ -20,6 +20,8 @@
 
 * [karyoploteR](https://bioconductor.org/packages/release/bioc/vignettes/karyoploteR/inst/doc/karyoploteR.html) performs nice plotting of karyograms.
 
+* [PRSice](https://choishingwan.github.io/PRSice/) conducts poligenic risk scores modelling. 
+
 ### Academic and research topics
 
 * [Tips for starting a PhD](https://www.nature.com/articles/d41586-018-07332-x) without getting nuts. Written by Lucy A. Taylor.
