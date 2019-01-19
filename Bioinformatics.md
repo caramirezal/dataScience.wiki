@@ -1,4 +1,6 @@
-### Notes on genetics
+### Notes on bioinformatics
+
+* [NIH seq pipelines](https://docs.gdc.cancer.gov/Data/Introduction/). A detailed set of pipelines used by NIH.
 
 * [Genetics online course](http://grunwaldlab.github.io/Population_Genetics_in_R/Authors.html). Written by Niklaus J. Grünwald and collaborators at Oregon State University.
 
