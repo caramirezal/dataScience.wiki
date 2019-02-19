@@ -26,6 +26,8 @@
 
 * [TwoSampleMR](https://github.com/MRCIEU/TwoSampleMR) is a poligenic score risk tool for modelling. [Here](https://mrcieu.github.io/TwoSampleMR/), you can find detailed documentation.
 
+* [ReactomePA](https://bioconductor.org/packages/release/bioc/vignettes/ReactomePA/inst/doc/ReactomePA.html) An easy to use pathway enrichment analysis tool.
+
 ### Academic and research topics
 
 * [Tips for starting a PhD](https://www.nature.com/articles/d41586-018-07332-x) without getting nuts. Written by Lucy A. Taylor.
