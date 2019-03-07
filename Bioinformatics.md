@@ -28,6 +28,8 @@
 
 * [ReactomePA](https://bioconductor.org/packages/release/bioc/vignettes/ReactomePA/inst/doc/ReactomePA.html) An easy to use pathway enrichment analysis tool.
 
+* [Paxtools R](https://bioconductor.org/packages/release/bioc/vignettes/paxtoolsr/inst/doc/using_paxtoolsr.html). Retrieve molecules and interactions from public available pathway repositories.
+
 ### Academic and research topics
 
 * [Tips for starting a PhD](https://www.nature.com/articles/d41586-018-07332-x) without getting nuts. Written by Lucy A. Taylor.
