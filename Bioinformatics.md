@@ -8,6 +8,8 @@
 
 * [QTL Nature Review](https://www.nature.com/scitable/topicpage/quantitative-trait-locus-qtl-analysis-53904) Quatitative Trait Locus tutorial.
 
+* [Network visualization](http://kateto.net/netscix2016). Very good tutorial on network definition and visualization using R and iGraph.
+
 ### Tools
 
 * [VCFtools documentation](http://vcftools.sourceforge.net/documentation.html) Allele frequency calculation, LD, converting VCF to plink formats and other related topics. [Last releases](https://github.com/vcftools/vcftools/releases).
