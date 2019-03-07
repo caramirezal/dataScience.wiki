@@ -8,7 +8,7 @@
 
 * [QTL Nature Review](https://www.nature.com/scitable/topicpage/quantitative-trait-locus-qtl-analysis-53904) Quatitative Trait Locus tutorial.
 
-* [Network visualization](http://kateto.net/netscix2016). Very good tutorial on network definition and visualization using R and iGraph.
+* [Network visualization tutorial](http://kateto.net/netscix2016). Very good tutorial on network definition and visualization using R and iGraph.
 
 ### Tools
 
