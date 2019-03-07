@@ -30,7 +30,7 @@
 
 * [ReactomePA](https://bioconductor.org/packages/release/bioc/vignettes/ReactomePA/inst/doc/ReactomePA.html) An easy to use pathway enrichment analysis tool.
 
-* [Paxtools R](https://bioconductor.org/packages/release/bioc/vignettes/paxtoolsr/inst/doc/using_paxtoolsr.html). Retrieve molecules and interactions from public available pathway repositories.
+* [Paxtools R](https://bioconductor.org/packages/release/bioc/vignettes/paxtoolsr/inst/doc/using_paxtoolsr.html). Retrieve molecules and interactions from public available pathway repositories. See also [KEGGgraph](https://www.bioconductor.org/packages/devel/bioc/vignettes/KEGGgraph/inst/doc/KEGGgraph.pdf) for an alternative library.
 
 ### Academic and research topics
 
