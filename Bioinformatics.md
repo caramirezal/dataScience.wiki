@@ -10,6 +10,8 @@
 
 * [Network visualization tutorial](http://kateto.net/netscix2016). Very good tutorial on network definition and visualization using R and iGraph.
 
+* [Recon 2.2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896983/). A tool for reconstructing human metabolism models.
+
 ### Tools
 
 * [VCFtools documentation](http://vcftools.sourceforge.net/documentation.html) Allele frequency calculation, LD, converting VCF to plink formats and other related topics. [Last releases](https://github.com/vcftools/vcftools/releases).
