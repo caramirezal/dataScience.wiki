@@ -10,7 +10,6 @@
 
 * [Network visualization tutorial](http://kateto.net/netscix2016). Very good tutorial on network definition and visualization using R and iGraph.
 
-* [Recon 2.2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896983/). A tool for reconstructing human metabolism models.
 
 ### Tools
 
@@ -33,6 +32,8 @@
 * [ReactomePA](https://bioconductor.org/packages/release/bioc/vignettes/ReactomePA/inst/doc/ReactomePA.html) An easy to use pathway enrichment analysis tool.
 
 * [Paxtools R](https://bioconductor.org/packages/release/bioc/vignettes/paxtoolsr/inst/doc/using_paxtoolsr.html). Retrieve molecules and interactions from public available pathway repositories. See also [KEGGgraph](https://www.bioconductor.org/packages/devel/bioc/vignettes/KEGGgraph/inst/doc/KEGGgraph.pdf) for an alternative library.
+
+* [Recon 2.2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896983/). A tool for reconstructing human metabolism models.
 
 ### Academic and research topics
 
