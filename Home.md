@@ -7,3 +7,7 @@
 * [Chromebook Data science](https://leanpub.com/universities/set/jhu/chromebook-data-science) John Hopkins University Course focused on expanding the limits of laptop or desktop computer work using cloud technologies.
 
 * [Git no bullshit](http://rogerdudler.github.io/git-guide/) really great introduction to the essentials of git.
+
+**Databases**
+
+* [Mortality in Mexico](https://www.inegi.org.mx/programas/mortalidad/default.html#Metadatos). From the National Institute of Statistics and Geography of Mexico. Available information related to mortality records. 
