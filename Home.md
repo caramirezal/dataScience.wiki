@@ -11,3 +11,7 @@
 **Databases**
 
 * [Mortality in Mexico](https://www.inegi.org.mx/programas/mortalidad/default.html#Metadatos). From the National Institute of Statistics and Geography of Mexico. Available information related to mortality records. 
+
+**Installations**
+
+* [Jupyter R kernel](https://irkernel.github.io/installation/). How to install R kernel for jupyter.
