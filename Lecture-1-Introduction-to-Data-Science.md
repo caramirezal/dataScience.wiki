@@ -6,6 +6,8 @@ In this course we focused in Data Science applied to Biomedical Research. The re
 
 ![Data Science in gTrends](https://github.com/caramirezal/dataScience/blob/master/figures/data_science_trend.png).
 
+---
+
 ## Lectures
 
 Programming is a hands on skill. Here, there some references that includes advices on how to fasten your learning regarding programming.
