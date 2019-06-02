@@ -12,4 +12,8 @@ Programming is a hands on skill. Here, there some references that includes advic
 
 * [Mastering your day as a programmer](https://lorenzwalthert.netlify.com/post/mastering-your-day-as-a-programmer-2/). Great post about healthy practices in programming.
 
+Data Science is a trending topic.
+
+* [Ciencia de Datos: la nueva licenciatura sexy](https://www.proceso.com.mx/577531/ciencia-de-datos-la-nueva-licenciatura-sexy). Data Science at the UNAM.
+
 
