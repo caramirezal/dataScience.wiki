@@ -14,6 +14,8 @@ Programming is a hands on skill. Here, there some references that includes advic
 
 Data Science is a trending topic.
 
+* [Cambridge Analytica](https://www.bbc.com/mundo/noticias-43472797). Facebook lost US $37.000 M in one day.
+
 * [Ciencia de Datos: la nueva licenciatura sexy](https://www.proceso.com.mx/577531/ciencia-de-datos-la-nueva-licenciatura-sexy). Data Science at the UNAM.
 
 
