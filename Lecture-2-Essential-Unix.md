@@ -27,5 +27,5 @@ The following resources provides additional documentation and more advanced lect
 
 * [The Unix workbench at Coursera](https://es.coursera.org/learn/unix). This course is developed by Data Science experts which are formers or current members of the NIH like Roger D. Peng, Brian Caffo and Sean Kross.
 
-* [The Unix worbench web book](https://seankross.com/the-unix-workbench/index.html). Written by Sean Kross it is the main documentation of the Unix workbench course above.  
+* [The Unix workbench web book](https://seankross.com/the-unix-workbench/index.html). Written by Sean Kross it is the main documentation of the Unix workbench course above.  
 
