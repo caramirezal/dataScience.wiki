@@ -10,7 +10,7 @@ In this course we focused in Data Science applied to Biomedical Research. The re
 
 ## Lectures
 
-Programming is a hands on skill. Here, there some references that includes advices on how to fasten your learning regarding programming.
+Programming is a hands on skill. Here, there some references that includes advices on how to improve your way of learning programming.
 
 * [The ten commandments for learning how to code](https://www.nature.com/articles/d41586-019-00653-5?utm_source=twitter&utm_medium=social&utm_content=organic&utm_campaign=NGMT_2_JAL_Nature). Ten tips on how to start to learn programming languages, by Atma Ivancevic.
 
