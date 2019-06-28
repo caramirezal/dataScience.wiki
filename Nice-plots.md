@@ -6,5 +6,6 @@
 
 * [Circlize](https://jokergoo.github.io/circlize_book/book/advanced-layout.html#combine-circular-plots). Amazing R package written by Zuguang Gu for the visualization of circular plots.
 
+* [Heatmaps post](https://www.datanovia.com/en/lessons/heatmap-in-r-static-and-interactive-visualization/). A really good publication about heatmaps using R libraries.
 
-
+* [ComplexHeatmaps](https://jokergoo.github.io/ComplexHeatmap-reference/book/introduction.html). Documentation of the ComplexHeatmaps R library for heatmaps plotting.
