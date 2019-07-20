@@ -13,7 +13,7 @@ Unix commands, as in any other programming languages, are sets of instructions f
 
 It is important to mention for the beginners that Linux commands are executed in a "Bash Terminal". In most free Linux distributions a Terminal can be open by typing "Ctrl+Alt+t" (where t is for terminal). In Mac you can use "Cmd+T". This shortcut will open a cold prompt waiting for you to type some commands and press enter.  If you enter a non recognized command an error message will arise. 
 
-Press:
+Type:
 
 `$ echo "Hola, mundo"`  
 
