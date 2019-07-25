@@ -12,6 +12,8 @@
 
 * [Mortality in Mexico](https://www.inegi.org.mx/programas/mortalidad/default.html#Metadatos). From the National Institute of Statistics and Geography of Mexico. Available information related to mortality records. 
 
+* [CONACYT](https://consultapublicamx.inai.org.mx/vut-web/faces/view/consultaPublica.xhtml#inicio). Open data from Mexican National Council of Science and Technology (CONACYT).
+
 **Installations**
 
 * [Jupyter R kernel](https://irkernel.github.io/installation/). How to install R kernel for jupyter.
