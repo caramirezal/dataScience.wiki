@@ -1,4 +1,6 @@
-# *Welcome to the Data Science Course*
+# Lecture 1.1 Introduction to Data Science
+
+## *Welcome to the Data Science Course*
 
 Currently, massive information and big data are trending topics. Those terms refers to stored information which are both big and complex. Data Science refers to the set of specialized tools which are required for the manipulation and analysis of complex data. This trend is related to the increasing capacity to store data in current memory devices. Nowadays, it is possible to store huge quantities of information without having any complex hardware facilities using cloud technologies. The aim of Data Science is to generate knowledge and value from stored information. 
 
