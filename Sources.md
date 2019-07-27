@@ -17,3 +17,7 @@
 **Installations**
 
 * [Jupyter R kernel](https://irkernel.github.io/installation/). How to install R kernel for jupyter.
+
+**Other useful sources**
+
+* [Symbol names](https://coolefriend.com/know-names-of-symbols-in-your-computer-keyboard/). List of keyboard and symbol names.
