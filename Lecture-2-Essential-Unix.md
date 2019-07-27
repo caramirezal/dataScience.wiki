@@ -1,10 +1,12 @@
-# Bash programming
+# 2. Essential Unix 
+
+## 2.1. Bash programming
 
 Unix is an operative system (OS) just as Windows or Android. In essence, OS are a set of tools to instruct your computer to perform all the tasks you need. There is an another important characteristic about OS. Machines, at the most deeper level can only understand binary (0/1) commands. Instead, OS are composed by text commands that a human can read and hence they serve as interfaces between users and the machine.
 
 We will use the most common shell language for Unix systems, like Linux and Mac, which is call Bash. If you are planning to become an expert in bioinformatics it is recommended to use Unix based OS, like for example Ubuntu or Mac, for several reasons: i) Bash commands have implemented very powerful routines for text processing which is very handy to process for example sequencing data, ii) Unix is also a free distributed OS and therefore it is fully documented.
 
-## Unix basic programming
+## 2.2. Unix basic programming
 
 Unix commands, as in any other programming languages, are sets of instructions for the computer and have the following characteristics:
 
@@ -27,7 +29,7 @@ Here, we will review a list of essential list of commands that you probably need
 
 The following resources provides additional documentation and more advanced lectures to master Unix programming.
 
-### Recommended sources
+## 2.3. Recommended sources
 
 * [The Unix workbench at Coursera](https://es.coursera.org/learn/unix). This course is developed by Data Science experts which are formers or current members of the NIH like Roger D. Peng, Brian Caffo and Sean Kross.
 
