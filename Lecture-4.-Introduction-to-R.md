@@ -24,6 +24,8 @@ Rscript r_script.R
 
 The output will be displayed in the screen and most be equal to the previous method of command execution.
 
+## 4.3. R essentials
+
 
 
 
