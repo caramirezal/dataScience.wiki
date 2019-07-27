@@ -1,6 +1,6 @@
-# Introduction to R language
+# 4. Introduction to R language
 
-## 1. Data Science R books
+## 4.1. Data Science R books
 
 We will nor review here the history of R language and go ahead, adopting a hands on points of view. The interested reader are referred to the following additional lectures:
 
@@ -8,7 +8,7 @@ We will nor review here the history of R language and go ahead, adopting a hands
 
 * [R for Data Science](http://r4ds.had.co.nz/index.html) Grolemund Garret and Hadley Wickham excellent book resource for Data Science.
 
-## 2. Executing R commands
+## 4.2. Executing R commands
 
 There a two main forms to execute R routines and commands. Type R in a Linux or Windows shell, this will open a log session with a different prompt `>` waiting for R commands. Type your first R command:
 
