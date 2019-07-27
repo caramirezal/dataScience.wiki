@@ -1,4 +1,4 @@
-## 3. R installation
+# 3. R installation
 
 ## 3.1. R and Rstudio installation
 
