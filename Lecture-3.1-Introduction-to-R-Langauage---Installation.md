@@ -41,7 +41,7 @@ rm rstudio-1.2.1335-amd64.deb
 
 * **Windows** Easy to install .exe files can be downloaded for windows OS. Links for R and Rstudio can be found [here](http://www.est.colpos.mx/R-mirror/) and [here](https://www.rstudio.com/products/rstudio/download/#download), respectively.
 
-## Essential R
+## 3. Essential R
 
 There a two main forms to execute R routines and commands. Type R in a Linux or Windows shell, this will open a log session with a different prompt `>` waiting for R commands. Type your first R command:
 
