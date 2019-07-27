@@ -2,3 +2,4 @@
 ## Data Science Course
 ## [**Lecture 1 Introduction to Data Science**](https://github.com/caramirezal/dataScience/wiki/Lecture-1-Introduction-to-Data-Science)
 ## [**Lecture 2 Essential Bash**](https://github.com/caramirezal/dataScience/wiki/Lecture-2-Essential-Unix)
+## [**Lecture 3.1 Introduction to R Language - Installation**](https://github.com/caramirezal/dataScience/wiki/Lecture-3.1-Introduction-to-R-Langauage---Installation)
