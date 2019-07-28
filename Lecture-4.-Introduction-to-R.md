@@ -82,7 +82,7 @@ In the menu section:
 
 We will revise how to define these variables. Open [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script using Rstudio.
 
-* Move down in the script lines, press 'ALT+ENTER' or click the 'Run' button and see the output behavior in the shell terminal shown in one of the Rstudio panels.
+* Move down the script lines, press 'ALT+ENTER' or click the 'Run' button and see the output behavior in the shell terminal shown in one of the Rstudio panels.
 
 * As in bash scripting '#' corresponds to a comment in R.
 
