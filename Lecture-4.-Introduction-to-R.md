@@ -66,6 +66,18 @@ Another additional 'objects':
 
 * User defined - Atomic variables can be combined in customable manners in order to define new objects.
 
+## 4.5. Rstudio
+
+Rstudio is a script manager that has a lot of features to make easier the process of programming, debugging, and deploy. We will see only a few of useful functions:
+
+In the menu section:
+
+*  File -> Open file. As in many other GUI programs this option simply open a program file, in this case an R script or a text file.
+
+* Section -> Set working directory. Set the current directory.
+
+* Tools -> Global options. Sets up code indentation, fonts, pane layout, and integration to other software options.
+
 ## 4.5. Getting Started
 
 We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view. You can copy and paste commands in an R session, R script or using Rstudio and see the output behavior.
