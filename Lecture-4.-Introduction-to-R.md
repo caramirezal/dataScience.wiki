@@ -80,4 +80,10 @@ In the menu section:
 
 ## 4.5. Getting Started
 
-We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view. You can copy and paste commands in an R session, R script or using Rstudio and see the output behavior.
+We will revise how to define these variables. Open [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script using Rstudio.
+
+* Move down in the script lines, press 'ALT+ENTER' or click the 'Run' button and see the output behavior in the shell terminal shown in one of the Rstudio panels.
+
+* As in bash scripting '#' corresponds to a comment in R.
+
+
