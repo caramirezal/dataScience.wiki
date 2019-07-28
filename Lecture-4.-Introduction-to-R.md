@@ -38,8 +38,32 @@ Actually, all computer algorithms can be defined by using a combination of the f
 
 In practical terms, programming is just to writte down a list of instructions given by the allready mentioned operations. Of course, Computer Science is more complex than, but this complexity has to be with mathematics and engineering and not with the coding skills itself. Programming is the basis for real world applications, but definitely, other skills such as mathematics and domain knowledge are required in order to solve problems.
 
+## 4.4. Classes of variables
 
+There are five types of R variables:
 
+* Numerical
+* Integer
+* Complex
+* Character
+* Logical
 
+Characters operations will be introduced latter, the rest variables are used along with the algebraic and logic operations defined above.
 
+More complex 'Objects' can be defined using that classes of variables. Here are some of them:
 
+* *Vectors* - Ordered arrays of variables of the same class. 
+
+* *Lists* - Ordered arrays of variables of different classes.
+
+* Matrices - Ordered arrays having variables of the same class. 
+
+* *Data frames* - Ordered lists of vectors. They have column and row attributes.
+
+Another additional 'objects':
+
+* Factors - Ordered vector of integer with associated tags of strings.
+
+* User defined - Atomic variables can be combined in customable manners in order to define new objects.
+
+We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view.
