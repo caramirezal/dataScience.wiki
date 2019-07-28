@@ -68,4 +68,4 @@ Another additional 'objects':
 
 ## 4.5. Getting Started
 
-We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view. You can copy and paste commands in an R session, R script or using Rstudio.
+We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view. You can copy and paste commands in an R session, R script or using Rstudio and see the output behavior.
