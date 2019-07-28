@@ -66,4 +66,6 @@ Another additional 'objects':
 
 * User defined - Atomic variables can be combined in customable manners in order to define new objects.
 
-We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view.
+## 4.5. Getting Started
+
+We will revise how to define these variables in [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script in a practical point of view. You can copy and paste commands in an R session, R script or using Rstudio.
