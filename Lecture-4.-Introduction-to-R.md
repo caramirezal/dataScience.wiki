@@ -8,7 +8,21 @@ We will nor review here the history of R language and go ahead, adopting a hands
 
 * [R for Data Science](http://r4ds.had.co.nz/index.html) Grolemund Garret and Hadley Wickham excellent book resource for Data Science.
 
-## 4.2. Executing R commands
+## 4.2. What is programming?
+
+Computer machines although seems to be very complex and able to perform an allmost infinite number of tasks, are essentially simple. In fact, it can be proven that any programmable algorithm can be given in terms of very few operations (see [Turing machine](https://en.wikipedia.org/wiki/Turing_machine)).
+
+Actually, all computer algorithms can be defined by using a combination of the following operations. 
+
+* Algebraic operations. Multiplication (*), division (/), summa (+) and substraction (-).
+
+* Logic operations. AND (&), OR (|) and not (!).
+
+* Iteration of the above-mentioned operations.
+
+In practical terms, programming is just to writte down a list of instructions given by the allready mentioned operations. Of course, Computer Science is more complex than, but this complexity has to be with mathematics and engineering and not with the coding skills itself. Programming is the basis for real world applications, but definitely, other skills such as mathematics and domain knowledge are required in order to solve problems.
+
+## 4.3. How to execute R commands
 
 There a two main forms to execute R routines and commands. Type R in a Linux or Windows shell, this will open a log session with a different prompt `>` waiting for R commands. Type your first R command:
 
@@ -24,19 +38,7 @@ Rscript r_script.R
 
 The output will be displayed in the screen and most be equal to the previous method of command execution.
 
-## 4.3. What is programming?
 
-Computer machines although seems to be very complex and able to perform an allmost infinite number of tasks, are essentially simple. In fact, it can be proven that any programmable algorithm can be given in terms of very few operations (see [Turing machine](https://en.wikipedia.org/wiki/Turing_machine)).
-
-Actually, all computer algorithms can be defined by using a combination of the following operations. 
-
-* Algebraic operations. Multiplication (*), division (/), summa (+) and substraction (-).
-
-* Logic operations. AND (&), OR (|) and not (!).
-
-* Iteration of the above-mentioned operations.
-
-In practical terms, programming is just to writte down a list of instructions given by the allready mentioned operations. Of course, Computer Science is more complex than, but this complexity has to be with mathematics and engineering and not with the coding skills itself. Programming is the basis for real world applications, but definitely, other skills such as mathematics and domain knowledge are required in order to solve problems.
 
 ## 4.4. Classes of variables
 
