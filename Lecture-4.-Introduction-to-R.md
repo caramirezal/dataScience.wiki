@@ -1,16 +1,6 @@
 # 4. Introduction to R language
 
-## 4.1. Data Science R books
-
-We will nor review here the history of R language and go ahead, adopting a hands on points of view. The interested reader are referred to the following additional lectures:
-
-* [R Programmming for Data Science](https://leanpub.com/rprogramming). A very good introduction to R programming focused in Data Science.
-
-* [R for Data Science](http://r4ds.had.co.nz/index.html) Grolemund Garret and Hadley Wickham excellent book resource for Data Science.
-
-* [Data Science Course notes](http://sux13.github.io/DataScienceSpCourseNotes/). Comprehensive set of notes corresponding to the Coursera *Data Science Specialization* from the Johns Hopkins University.
-
-## 4.2. What is programming?
+## 4.1. What is programming?
 
 Computer machines although seems to be very complex and able to perform an allmost infinite number of tasks, are essentially simple. In fact, it can be proven that any programmable algorithm can be given in terms of very few operations (see [Turing machine](https://en.wikipedia.org/wiki/Turing_machine)).
 
@@ -23,6 +13,18 @@ Actually, all computer algorithms can be defined by using a combination of the f
 * Iteration of the above-mentioned operations.
 
 In practical terms, programming is just to writte down a list of instructions given by the allready mentioned operations. Of course, Computer Science is more complex than, but this complexity has to be with mathematics and engineering and not with the coding skills itself. Programming is the basis for real world applications, but definitely, other skills such as mathematics and domain knowledge are required in order to solve problems.
+
+
+## 4.2. Data Science R books
+
+We will nor review here the history of R language and go ahead, adopting a hands on points of view. The interested reader are referred to the following additional lectures:
+
+* [R Programmming for Data Science](https://leanpub.com/rprogramming). A very good introduction to R programming focused in Data Science.
+
+* [R for Data Science](http://r4ds.had.co.nz/index.html) Grolemund Garret and Hadley Wickham excellent book resource for Data Science.
+
+* [Data Science Course notes](http://sux13.github.io/DataScienceSpCourseNotes/). Comprehensive set of notes corresponding to the Coursera *Data Science Specialization* from the Johns Hopkins University.
+
 
 ## 4.3. How to execute R commands
 
@@ -40,9 +42,19 @@ Rscript r_script.R
 
 The output will be displayed in the screen and most be equal to the previous method of command execution.
 
+## 4.4. Rstudio
 
+Rstudio is a script manager that has a lot of features to make easier the process of programming, debugging, and deploy. We will see only a few of useful functions:
 
-## 4.4. Classes of variables
+In the menu section:
+
+*  File -> Open file. As in many other GUI programs this option simply open a program file, in this case an R script or a text file.
+
+* Section -> Set working directory. Set the current directory.
+
+* Tools -> Global options. Sets up code indentation, fonts, pane layout, and integration to other software options.
+
+## 4.5. Classes of variables
 
 There are five types of R variables:
 
@@ -70,19 +82,9 @@ Another additional 'objects':
 
 * User defined - Atomic variables can be combined in customable manners in order to define new objects.
 
-## 4.5. Rstudio
 
-Rstudio is a script manager that has a lot of features to make easier the process of programming, debugging, and deploy. We will see only a few of useful functions:
 
-In the menu section:
-
-*  File -> Open file. As in many other GUI programs this option simply open a program file, in this case an R script or a text file.
-
-* Section -> Set working directory. Set the current directory.
-
-* Tools -> Global options. Sets up code indentation, fonts, pane layout, and integration to other software options.
-
-## 4.5. Getting Started
+## 4.6. Getting Started
 
 We will revise how to define these variables. Download or copy and paste [this](https://raw.githubusercontent.com/caramirezal/dataScience/master/courses/intro.R) script in a source panel in Rstudio.
 
@@ -90,7 +92,7 @@ We will revise how to define these variables. Download or copy and paste [this](
 
 * As in bash scripting '#' corresponds to a comment in R.
 
-## 4.6. Programming practice
+## 4.7. Programming practice
 
 [Swirl](https://swirlstats.com/) is a R package developed for teaching and learning R programming.
 
