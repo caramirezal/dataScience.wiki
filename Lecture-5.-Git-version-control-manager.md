@@ -130,7 +130,7 @@ git push origin myFirstVersion
 
 Look at the changes in your GitHub repository in your web browser.
 
-Finally, when testing is useful to make changes in a new version until you are sure your modifications are safe. Then, you can go back to the main stream of the work and update that changes. You can do that by making a merge of the new version with the master version. Just
+When testing it is useful to make changes in a new version until you are sure your modifications are safe. Then, you can go back to the main stream of the work and update that changes. You can do that by making a merge of the new version with the master version. Just:
 
 ```
 ## Use checkout to locate your branch to the destination version you want to merge
