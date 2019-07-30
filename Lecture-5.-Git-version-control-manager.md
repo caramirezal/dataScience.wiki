@@ -12,6 +12,7 @@ Git has the following advantages:
 
 * Give acknowledgment to your work.
 
+
 ## 5.1. Git installation
 
 Download Git from the following links according to your proper OS system:
@@ -65,7 +66,7 @@ git clone https://github.com/caramirezal/dataScienceCourse2019.git
 If the cloning process is correct a folder with the name dataScienceCourse2019 (or your choosed name) with the same composition of the GitHub repository will be created. You can now add files to your working folder.
 
 
-## 5.3. Essential Git commands
+## 5.4. Essential Git commands
 
 For a simple example, we will edit the README.md file with an 'Hola, GitHub' message and update the changes in our brand new repository.
 
@@ -93,3 +94,55 @@ NOTE: When pushing changes to GitHub for the first time you need to identify you
 `git config --global user.name "Your Name"`
 
 NOTE: Above shown commands can also be used in Windows through Git BASH tool when installed.
+
+## 5.5. Making versions
+
+Let's create a new version of the work we did. Instead of editing our previous changes we will create a different version so all that we did before will not be lost but will remain as a different version.
+
+Git has a tree structure where branches represent your commited versions. The following command creates a branch (version) and switch to it.
+
+```
+git checkout -b myFirstVersion
+```
+
+See the new branch using:
+
+```
+git branch
+```
+
+Push the version to GitHub repository:
+
+```
+git push origin myFirstVersion
+```
+
+Now you can see the branch in Github at your web browser. Edit your local README.md file with the string 'My first Git version', then push your changes as before:
+
+```
+git add README.md
+
+git commit -m 'my first Git version'
+
+## push the changes to myFirstVersion branch instead of the default master branch
+git push origin myFirstVersion
+```
+
+Look at the changes in your GitHub repository in your web browser.
+
+Finally, when testing is useful to make changes in a new version until you are sure your modifications are safe. Then, you can go back to the main stream of the work and update that changes. You can do that by making a merge of the new version with the master version. Just
+
+```
+## Use checkout to locate your branch to the destination version you want to merge
+git checkout origin master
+
+## Merge a version to the current branch
+git merge myFirstVersion
+```
+
+See the changes in your GitHub repository.
+  
+## Additional sources
+
+* [Git no bullshit](http://rogerdudler.github.io/git-guide/). Really great introduction to the essentials of git.
+
