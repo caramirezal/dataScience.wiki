@@ -8,6 +8,8 @@ We will nor review here the history of R language and go ahead, adopting a hands
 
 * [R for Data Science](http://r4ds.had.co.nz/index.html) Grolemund Garret and Hadley Wickham excellent book resource for Data Science.
 
+* [Data Science Course notes](http://sux13.github.io/DataScienceSpCourseNotes/). Comprehensive set of notes corresponding to the Coursera *Data Science Specialization* from the Johns Hopkins University.
+
 ## 4.2. What is programming?
 
 Computer machines although seems to be very complex and able to perform an allmost infinite number of tasks, are essentially simple. In fact, it can be proven that any programmable algorithm can be given in terms of very few operations (see [Turing machine](https://en.wikipedia.org/wiki/Turing_machine)).
@@ -82,10 +84,23 @@ In the menu section:
 
 ## 4.5. Getting Started
 
-We will revise how to define these variables. Open [this](https://github.com/caramirezal/dataScience/blob/master/courses/intro.R) script using Rstudio.
+We will revise how to define these variables. Download or copy and paste [this](https://raw.githubusercontent.com/caramirezal/dataScience/master/courses/intro.R) script in a source panel in Rstudio.
 
 * Move down the script lines, press 'ALT+ENTER' or click the 'Run' button and see the output behavior in the shell terminal shown in one of the Rstudio panels.
 
 * As in bash scripting '#' corresponds to a comment in R.
 
+## 4.6. Programming practice
+
+[Swirl](https://swirlstats.com/) is a R package developed for teaching and learning R programming.
+
+1. Installing R packages: Install and load swirl 
+1.1 **Linux** installation [notes](https://gist.github.com/caramirezal/1abb539e0a01c9e4e7ab1ff281c8cfa5).
+
+2. Type `swirl()` inside R terminal. Follow the instructions given by swirl. The following lessons are recommended for getting practice for this lecture.
+  
+ 1: Basic Building Blocks     
+ 3: Sequences of Numbers       
+ 4: Vectors                    
+ 6: Subsetting Vectors 
 
