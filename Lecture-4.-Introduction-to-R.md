@@ -66,7 +66,7 @@ More complex 'Objects' can be defined using that classes of variables. Here are 
 
 Another additional 'objects':
 
-* Factors - Ordered vector of integer with associated tags of strings.
+* Factors - Ordered vector of integer with associated tags of strings called levels. Intuitively factors can be seen as variable categories.
 
 * User defined - Atomic variables can be combined in customable manners in order to define new objects.
 
