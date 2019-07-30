@@ -67,9 +67,26 @@ If the cloning process is correct a folder with the name dataScienceCourse2019 (
 
 ## 5.3. Essential Git commands
 
-## 5.#. Setting Git configuration for the first time 
+For a simple example, we will edit the README.md file with an 'Hola, GitHub' message and update the changes in our brand new repository.
 
-When running Git fot the first time you need to identify yourself by using the following commands:
+* Edit the README.md with any text editor (possibly Rstudio) and save the changes.
+
+* In a shell terminal (you can use power shell in Windows) type the following commands:
+
+```
+## Add file so Git get notice of the change
+git add README.md
+
+## Commit the added file with a message explaining changes done in the README.md file
+git commit -m 'my first commit for GitHub'
+
+## Push your changes
+git push origin master
+```
+
+The last command will upload your changes in GitHub repository, you can now see the changes in your web browser by refreshing your repository. You will see the added line in the presentation README section.
+
+NOTE: When pushing changes to GitHub for the first time you need to identify yourself by using the following commands:
 
 `git config --global user.email "you@example.com"`
 
