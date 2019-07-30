@@ -95,12 +95,13 @@ We will revise how to define these variables. Download or copy and paste [this](
 [Swirl](https://swirlstats.com/) is a R package developed for teaching and learning R programming.
 
 1. Installing R packages: Install and load swirl 
-1.1 **Linux** installation [notes](https://gist.github.com/caramirezal/1abb539e0a01c9e4e7ab1ff281c8cfa5).
+
+* **Linux** installation [notes](https://gist.github.com/caramirezal/1abb539e0a01c9e4e7ab1ff281c8cfa5).
 
 2. Type `swirl()` inside R terminal. Follow the instructions given by swirl. The following lessons are recommended for getting practice for this lecture.
   
- 1: Basic Building Blocks     
- 3: Sequences of Numbers       
- 4: Vectors                    
- 6: Subsetting Vectors 
+ * 1: Basic Building Blocks     
+ * 3: Sequences of Numbers       
+ * 4: Vectors                    
+ * 6: Subsetting Vectors 
 
