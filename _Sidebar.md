@@ -1,6 +1,6 @@
 # Data Science Course
 ## [**Lecture 1. Introduction to Data Science**](https://github.com/caramirezal/dataScience/wiki/Lecture-1-Introduction-to-Data-Science)
-## [**Lecture 2. Essential Bash**](https://github.com/caramirezal/dataScience/wiki/Lecture-2-Essential-Unix)
+## [**Lecture 2. Essential Bash**](https://github.com/caramirezal/dataScience/wiki/Lecture-2.-Essential-Unix)
 ## [**Lecture 3. R Installation**](https://github.com/caramirezal/dataScience/wiki/Lecture-3.-R-installation)
 ## [**Lecture 4. Introduction to R**](https://github.com/caramirezal/dataScience/wiki/Lecture-4.-Introduction-to-R)
 ## [**Lecture 5. Git version control manager**](https://github.com/caramirezal/dataScience/wiki/Lecture-5.-Git-version-control-manager)
