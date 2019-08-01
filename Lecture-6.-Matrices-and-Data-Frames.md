@@ -1,0 +1,47 @@
+## 6. Matrices and Data Frames
+
+Here, we will see how import data tables into R objects. Tables are rectangular arrays of rows and columns. 
+
+There are two main arrays of tabular data in R:
+
+* **Matrices**: Arrays of values of the same class. 
+
+* **Data frames**: A list of arrays of the same or different class.
+
+When defining or loading tabular data into R, the recommendation is to use Data Frames for the most cases and using matrices only in the cases where you have good reasons to do it so, for example if you need to perform linear algebra or related algorithms.
+
+If you have tables with mixed classes of data as for example numerical values from experiments labeled with categories like case or controls, then your only option are Data Frames. In following chapters, you will see that Data Frames are especially good for categorical variables. 
+
+## 6.1. Tabular data formats
+
+Tabular are generally stored in simple text files with different formats that differs in the type of variable separators.
+
+* **TSV**: Tab separated variables file. 
+
+* **CSV**: Comma separated variables file.
+
+In general, it can be defined any tabular array with arbitrary elections of the separator. 
+
+## 6.2. Reading tables into R
+
+The process of reading tables for different formats is kind of an art that requires inspecting the file after loading, proof and error and searching sources of arising issues. Sometimes, errors can arise from an additional separator in a given line or differences in keyboard coding laguages. The process of issues solving is known as debugging. Some advices are:
+
+* Allways inspect the file format, previously. You can use `less` bash command. 
+
+* Test the reading process with little slices first. Read the first 10 lines and scale latter.
+
+* Be aware of data dimensions. Roughly a Data Frame with dimensions: 1.5 M x 120 will size 1.34 GB. 
+
+## 6.3. Data repositories
+
+Open CONACYT official web page in your browser. 
+
+* Then follow the path: Transparencia -> Consejo Nacional de Ciencia y Tecnología (Conacyt)
+
+* Click on some category associated icon and perform a data query. For example, download 'Sueldos' in the period of 2019.
+
+Download these zip files 
+
+## 6.4. Programming practice
+
+We will review main data tables operations in this script.
