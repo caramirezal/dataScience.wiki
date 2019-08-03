@@ -34,6 +34,14 @@ The process of reading tables for different formats is kind of an art that requi
 
 ## 6.3. Data repositories
 
+Repositories are generally web based platforms to store and share data and they can be private or public. One of the main reason to store data in repositories is to increase reproducibility in research. We will make a distinction of both **reproducibility** and **replicability** of experiments. Reproducibility refers to the process of running the same implemented algorithms over some data as in previously reported articles and getting the same results. Whilst replicability means implementing based in the reported pipeline and again observing coincidence between both results [Plesser H E et al, 2017].
+
+These are some examples of repositories for biomedical data:
+
+* [NCBI](https://www.ncbi.nlm.nih.gov/). If you work in a scientific field you surely have used PubMed repository for scientific papers. NCBI has become a repository of repositories from different scientific domains.
+
+* [1000genomes](https://www.internationalgenome.org/). Currently coordinated by the EMBL, was part of an iniciative to perform genotyping for 1000 humans from many countries and share the data in order to create a genetic map for human populations.
+
 Open CONACYT official web page in your browser. 
 
 * Then follow the path: Transparencia -> Consejo Nacional de Ciencia y Tecnología (Conacyt)
