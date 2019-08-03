@@ -18,6 +18,8 @@
 
 * [Jupyter R kernel](https://irkernel.github.io/installation/). How to install R kernel for jupyter.
 
+* [Open Broadcaster Software](http://linuxpitstop.com/install-open-broadcaster-software-obs-in-ubuntu-15-04/). OBS is a tool for video streaming. Tutorial for OBS installation with shell commands in Ubuntu. A tutorial on how to stream computer screen records to youtube using OBS can be found [here](https://www.youtube.com/watch?v=EdR2DUxC1is&t=3s).
+
 **Other useful sources**
 
 * [Symbol names](https://coolefriend.com/know-names-of-symbols-in-your-computer-keyboard/). List of keyboard and symbol names.
