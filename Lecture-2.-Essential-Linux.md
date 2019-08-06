@@ -8,7 +8,7 @@ We will use the most common shell language for Unix systems, like Linux and Mac,
 
 ## 2.2. How to get linux running
 
-Linux comes in many flavours. Ubuntu is one of the most popular Linux distributions, probably because for its user friendly interface good enough to start with. For more advanced applications such as server installation for platforms it is recommended more stable distribution such as Debian or Gentoo. We will use Ubuntu in this course.
+Linux comes in many flavours. Ubuntu is one of the most popular Linux distributions, probably because it is an user friendly interface good enough for a computer desktop. For more advanced applications such as server installation for platforms it is recommended more stable distribution such as Debian or Gentoo. We will use Ubuntu in this course.
 
 Linux installation may vary a lot from one distribution to another and also between different types of hardware. The main steps are sketched:
 
@@ -22,9 +22,9 @@ Linux installation may vary a lot from one distribution to another and also betw
 
 * Plug your USB, restart the system. You will see Ubuntu Graphical User Interface (GUI) guiding the installation process. Then, the process is straightforward. 
 
-## 2.3. Unix basic programming
+## 2.3. Linux basic programming
 
-Unix commands, as in any other programming languages, are sets of instructions for the computer and have the following characteristics:
+Linux commands, as in any other programming languages, are sets of instructions for the computer and have the following characteristics:
 
 * They are executed in a line by line ordered manner.
 * They are case sensitive.
