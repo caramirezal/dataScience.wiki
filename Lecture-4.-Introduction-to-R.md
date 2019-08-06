@@ -24,7 +24,7 @@ You probably have faced error messages during installation or during the executi
 
 When facing problems you most think that is very possible that many other people have encountered the same issue and some of them were are to find a solution. You may be surprise to know how big is the comunity of enthusiastic developers and informaticians sharing questions and showing solutions in the web. Some famous developer communities are biostar (bioinformatics), stackoverflow (informatics in general). 
 
-The best way to find for a solution is simply googling the error message that you got or part of them and following the instructions of someone who have solved the issue. Maybe, there are even video tutorial pubished in the web teaching how to fix your problem. It is not superfluous to mention that you may consult the documentation for every program or library. Remember, you may learn more from failure than success. Some times errors can give you insights about important steps in your workflow.
+The best way to look for a solution is simply googling the error message that you got or part of them and following the instructions of someone who have solved the issue. Maybe, there are even video tutorial pubished in the web teaching how to fix your problem. It is not superfluous to mention that you may consult the documentation for every program or library. Remember, you may learn more from failure than success. Some times errors can give you insights about important steps in your workflow.
 
 
 ## 4.3. Data Science R books
