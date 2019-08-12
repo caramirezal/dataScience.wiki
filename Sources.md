@@ -8,6 +8,8 @@
 
 * [Git no bullshit](http://rogerdudler.github.io/git-guide/) really great introduction to the essentials of git.
 
+* [Bookdown: Authoring Books and technical reports with R](https://bookdown.org/yihui/bookdown/). By Yihui Xie, explain how to create books using R marckdown.
+
 **Databases**
 
 * [Mortality in Mexico](https://www.inegi.org.mx/programas/mortalidad/default.html#Metadatos). From the National Institute of Statistics and Geography of Mexico. Available information related to mortality records. 
