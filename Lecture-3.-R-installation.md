@@ -2,7 +2,7 @@
 
 ## 3.1. R and Rstudio installation
 
-Rstudio is a R script manager tool which is very useful for coding, debooging, instaling and creating packages. It also can be integrated to Git, R marckdown and Shiny, which makes it a very powerful tool. Hence, we will use it during this course.  
+Rstudio is a R script manager tool which is very useful for coding, debooging, installing and creating packages. It also can be integrated to Git, R marckdown and Shiny, which makes it a very powerful tool. Hence, we will use it during this course.  
 
 ## 3.2. **Linux** 
 
@@ -20,7 +20,7 @@ sudo apt-get install r-base
 sudo apt-get install r-base-dev
 ```
 
-Then, install Rstudio by tiping:
+Then, install Rstudio by typing:
 
 ```
 sudo apt-get install gdebi-core
