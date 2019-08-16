@@ -4,7 +4,7 @@
 
 Git has the following advantages:
 
-* Make control version easier (when used in combination with coding practices).
+* Make control version easier (when used in combination with good coding practices).
 
 * Allow sharing scripts (reproducibility) and collaborative working.
 
