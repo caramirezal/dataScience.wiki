@@ -1,0 +1,1 @@
+* [Statistical Inference](https://leanpub.com/LittleInferenceBook/read#leanpub-auto-hypothesis-testing-1). Book by Brain Caffo.
