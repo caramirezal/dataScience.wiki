@@ -42,14 +42,25 @@ These are some examples of repositories for biomedical data:
 
 * [1000genomes](https://www.internationalgenome.org/). Currently coordinated by the EMBL, was part of an iniciative to perform genotyping for 1000 humans from many countries and share the data in order to create a genetic map for human populations.
 
+## 6.4. Getting Started
+
 Open CONACYT official web page in your browser. 
 
 * Then follow the path: Transparencia -> Consejo Nacional de Ciencia y Tecnología (Conacyt)
 
 * Click on some category associated icon and perform a data query. For example, download 'Sueldos' in the period of 2019.
 
-Download these zip files 
+You can download the above-mentioned file in this [link](https://github.com/caramirezal/dataScience/raw/master/data/INFORMACION_109_229362.zip). This file corresponds to a zip file that contains "8 LGT_Art_70_Fr_VIII_1er semestre_229363.xlsx" file that contains information about CONACYT salaries.
 
-## 6.4. Programming practice
+We will have a hands on introduction to dataframes through this [SCRIPT](https://github.com/caramirezal/dataScience/blob/master/courses/dataframes_matrices.R).
 
-We will review main data tables operations in this script.
+
+## 6.5. Programming practice
+
+Go ahead to the following swirl modules:
+
+ * 7: Matrices and Data Frames
+
+ * 10: lapply and sapply
+
+ * 5: Missing Values
