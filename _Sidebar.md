@@ -4,3 +4,4 @@
 ## [**Lecture 3. R Installation**](https://github.com/caramirezal/dataScience/wiki/Lecture-3.-R-installation)
 ## [**Lecture 4. Introduction to R**](https://github.com/caramirezal/dataScience/wiki/Lecture-4.-Introduction-to-R)
 ## [**Lecture 5. Git version control manager**](https://github.com/caramirezal/dataScience/wiki/Lecture-5.-Git-version-control-manager)
+## [**Lecture 6. Data frames and matrices**](https://github.com/caramirezal/dataScience/wiki/Lecture-6.-Matrices-and-Data-Frames)
