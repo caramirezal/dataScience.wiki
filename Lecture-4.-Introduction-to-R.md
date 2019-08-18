@@ -8,11 +8,21 @@ Actually, all computer algorithms can be defined by using a combination of the f
 
 * Algebraic operations. Multiplication (*), division (/), summa (+) and substraction (-).
 
-* Logic operations. AND (&), OR (|) and not (!).
+* Logic operations. *AND* (&), *OR* (|) and *not* (!).
 
 * Iteration of the above-mentioned operations.
 
 In practical terms, programming is just to writte down a list of instructions given by the allready mentioned operations. Of course, Computer Science is more complex than, but this complexity has to be with mathematics and engineering and not with the coding skills itself. Programming is the basis for real world applications, but definitely, other skills such as mathematics and domain knowledge are required in order to solve problems.
+
+**NOTE**: Remember the definition of logical operations. 
+
+Let *L1* and *L2* be two logical variables. Then
+
+* *L1 AND L2* is **true** if and only if both *L1* and *L2* are **true**.
+
+* *L1 OR L2* is **true** if at least one of the two variables (*L1*, *L2*) is **true**.
+
+* *NOT L1* is the opposite value of *L1*.
 
 ## 4.2. Handling errors
 
