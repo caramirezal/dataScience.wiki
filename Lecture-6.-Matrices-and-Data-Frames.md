@@ -50,7 +50,7 @@ Open CONACYT official web page in your browser.
 
 * Click on some category associated icon and perform a data query. For example, download 'Sueldos' in the period of 2019.
 
-You can download the above-mentioned file in this [link](https://github.com/caramirezal/dataScience/raw/master/data/INFORMACION_109_229362.zip). This file corresponds to a zip file that contains "8 LGT_Art_70_Fr_VIII_1er semestre_229363.xlsx" file that contains information about CONACYT salaries.
+You can download the above-mentioned file in this [link](https://github.com/caramirezal/dataScience/raw/master/data/8%20LGT_Art_70_Fr_VIII_1er%20semestre_229363.tsv). This file corresponds to a .tsv file that contains "8 LGT_Art_70_Fr_VIII_1er semestre_229363.tsv" file that contains information about CONACYT salaries.
 
 We will revise the following points:
 
