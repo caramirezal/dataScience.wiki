@@ -54,7 +54,7 @@ You can download the above-mentioned file in this [link](https://github.com/cara
 
 We will revise the following points:
 
-* [Data Frames manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html)
+* [Data Frames manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html). Watch the [video](https://youtu.be/buaJP9_kvi8).
 
 
 ## 6.5. Programming practice
