@@ -52,7 +52,9 @@ Open CONACYT official web page in your browser.
 
 You can download the above-mentioned file in this [link](https://github.com/caramirezal/dataScience/raw/master/data/INFORMACION_109_229362.zip). This file corresponds to a zip file that contains "8 LGT_Art_70_Fr_VIII_1er semestre_229363.xlsx" file that contains information about CONACYT salaries.
 
-We will have a hands on introduction to dataframes through this [SCRIPT](https://github.com/caramirezal/dataScience/blob/master/courses/dataframes_matrices.R).
+We will revise the following points:
+
+* [Dataframes manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html)
 
 
 ## 6.5. Programming practice
