@@ -6,11 +6,11 @@ There are two main arrays of tabular data in R:
 
 * **Matrices**: Arrays of values of the same class. 
 
-* **Data frames**: A list of arrays of the same or different class.
+* **Data Frames**: A list of arrays of the same or different class.
 
 When defining or loading tabular data into R, the recommendation is to use Data Frames for the most cases and using matrices only in the cases where you have good reasons to do it so, for example if you need to perform linear algebra or related algorithms.
 
-If you have tables with mixed classes of data as for example numerical values from experiments labeled with categories like case or controls, then your only option are Data Frames. In following chapters, you will see that Data Frames are especially good for categorical variables. 
+If you have tables with mixed classes of data as for example numerical values from experiments labeled with categories, for example, cases or controls, then your only option are Data Frames. In following chapters, you will see that Data Frames are especially good for categorical variables. 
 
 ## 6.1. Tabular data formats
 
@@ -54,7 +54,7 @@ You can download the above-mentioned file in this [link](https://github.com/cara
 
 We will revise the following points:
 
-* [Dataframes manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html)
+* [Data Frames manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html)
 
 
 ## 6.5. Programming practice
