@@ -56,7 +56,7 @@ We will revise the following points:
 
 * [Data Frames manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html). Watch the [video](https://youtu.be/buaJP9_kvi8).
 
-* [Casting values](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_casting_values.html).
+* [Casting values](https://caramirezal.github.io//dataScienceCourse/dataframes_matrices-df_casting_values.html).
 
 
 ## 6.5. Programming practice
