@@ -58,7 +58,7 @@ We will revise the following points:
 
 * [Casting values](https://caramirezal.github.io//dataScienceCourse/dataframes_matrices-df_casting_values.html). Wath the [video](https://youtu.be/bzomGHtFHLI).
 
-* [Reading data into R](https://caramirezal.github.io//dataScienceCourse/Lecture_6_df_matrices_reading_data_into_R.html).
+* [Reading data into R](https://caramirezal.github.io//dataScienceCourse/Lecture_6_df_matrices_reading_data_into_R.html). Wath [this](https://youtu.be/WmPC2HeaQ48) video.
 
 
 ## 6.5. Programming practice
