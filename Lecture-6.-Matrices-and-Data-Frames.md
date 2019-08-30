@@ -60,7 +60,7 @@ We will revise the following points:
 
 * [Reading data into R](https://caramirezal.github.io//dataScienceCourse/Lecture_6_df_matrices_reading_data_into_R.html). Watch the [video](https://youtu.be/WmPC2HeaQ48).
 
-* [Looping functions - apply, sapply and lapply](https://caramirezal.github.io//dataScienceCourse/Lecture_6.5_df_n_matrices_apply_functions.html).
+* [Looping functions - apply, sapply and lapply](https://caramirezal.github.io//dataScienceCourse/Lecture_6.5_df_n_matrices_apply_functions.html). Watch the [video](https://www.youtube.com/watch?v=UGecRWvpoA8&t=10s).
 
 
 ## 6.5. Programming practice
