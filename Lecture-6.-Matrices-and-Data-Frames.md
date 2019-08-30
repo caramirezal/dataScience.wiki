@@ -44,14 +44,6 @@ These are some examples of repositories for biomedical data:
 
 ## 6.4. Getting Started
 
-Open CONACYT official web page in your browser. 
-
-* Then follow the path: Transparencia -> Consejo Nacional de Ciencia y Tecnología (Conacyt)
-
-* Click on some category associated icon and perform a data query. For example, download 'Sueldos' in the period of 2019.
-
-You can download the above-mentioned file in this [link](https://github.com/caramirezal/dataScience/raw/master/data/8%20LGT_Art_70_Fr_VIII_1er%20semestre_229363.tsv). This file corresponds to a .tsv file that contains "8 LGT_Art_70_Fr_VIII_1er semestre_229363.tsv" file that contains information about CONACYT salaries.
-
 We will revise the following points:
 
 * [Data Frames manipulation](https://caramirezal.github.io/dataScienceCourse/dataframes_matrices-df_manipulation.html). Watch the [video](https://youtu.be/buaJP9_kvi8).
