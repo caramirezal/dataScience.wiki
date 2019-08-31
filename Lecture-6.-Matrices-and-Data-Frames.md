@@ -54,6 +54,8 @@ We will revise the following points:
 
 * [Looping functions - apply, sapply and lapply](https://caramirezal.github.io//dataScienceCourse/Lecture_6.5_df_n_matrices_apply_functions.html). Watch the [video](https://www.youtube.com/watch?v=UGecRWvpoA8&t=10s).
 
+* [dplyr](https://caramirezal.github.io//dataScienceCourse/Lecture_6.6_df_matrices_dplyr.html). 
+
 
 ## 6.5. Programming practice
 
