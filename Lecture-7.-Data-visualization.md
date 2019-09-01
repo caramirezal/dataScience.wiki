@@ -16,4 +16,12 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * Layered grammar (ggplot)
 
-## 7.2. Base plot
+## 7.2. Base plot functions
+
+Base plotting routines are built in functions integrated in R language designed for quick plot and data inspection. This type of plots are constructed mainly in a plot by plot and layer by layer simple philosophy.
+
+We must consider some important parameters for these functions:
+
+* graph devices
+
+
