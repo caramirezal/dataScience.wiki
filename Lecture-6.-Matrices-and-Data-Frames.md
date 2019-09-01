@@ -56,6 +56,7 @@ We will revise the following points:
 
 * [Dataframes with dplyr](https://caramirezal.github.io//dataScienceCourse/Lecture_6.6_df_matrices_dplyr.html). 
 
+* [Matrices](https://caramirezal.github.io//dataScienceCourse/Lecture_6.6_df_n_matrices_matrices.html). 
 
 ## 6.5. Programming practice
 
