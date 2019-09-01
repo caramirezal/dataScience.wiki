@@ -25,3 +25,6 @@ We must consider some important parameters for these functions:
 * graph devices
 
 
+## 7. Further lectures
+
+[R for Data Science](https://r4ds.had.co.nz/data-visualisation.html). Hadley Wickham book.
