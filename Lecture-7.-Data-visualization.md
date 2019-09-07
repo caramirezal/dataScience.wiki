@@ -18,11 +18,19 @@ There are three main types of plotting systems which differs in the purpose but 
 
 ## 7.2. Base plot functions
 
-Base plotting routines are built in functions integrated in R language designed for quick plot and data inspection. This type of plots are constructed mainly in a plot by plot and layer by layer simple philosophy.
+Base plotting routines are built in functions integrated in R language designed for quick plot and data inspection. This type of plots are constructed mainly in a plot by plot and layer by layer simple philosophy. 
+
+These set of functions are specially appropiate for exploratory data analysis in order to visualize main patterns in data.
 
 We must consider some important parameters for these functions:
 
 * graph devices
+
+* Global parameters
+
+## 7.3. Lattice 
+
+Implemented in lattice R library can be used for plotting panels for multiple plots in a somewhat nice format.
 
 
 ## 7. Further lectures
