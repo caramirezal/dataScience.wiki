@@ -36,7 +36,7 @@ Implemented in lattice R library can be used for plotting panels for multiple pl
 
 * [Base plotting](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._Data_Visualization.html).
 
-* [Categories](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._data_visualization_categories.html),
+* [Categories](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._data_visualization_categories.html).
 
 ## 7. Further lectures
 
