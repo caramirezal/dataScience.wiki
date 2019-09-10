@@ -10,34 +10,20 @@ Data visualization have two main purposes:
 
 There are three main types of plotting systems which differs in the purpose but also in their conceptual framework.
 
-* Base plot functions
+* Base plot functions - Base plotting routines are built in functions integrated in R language designed for quick plot and data inspection. This type of plots are constructed mainly in a plot by plot and layer by layer simple philosophy. These set of functions are specially appropiate for exploratory data analysis in order to visualize main patterns in data. Plots are defined and annotated layer by layer.
 
-* Lattice functions
+* Lattice functions - Implemented in lattice R library can be used for plotting panels for multiple plots in a somewhat nice format. Lattice main goal is to define as many plots as possible in a easy manner.
 
-* Layered grammar (ggplot)
+* Layered grammar (ggplot) - Implements a conceptual framework that combines aspects from built in and lattice functions, but also allows more complex plots. It is specially convinient for handling categories.
 
-## 7.2. Base plot functions
 
-Base plotting routines are built in functions integrated in R language designed for quick plot and data inspection. This type of plots are constructed mainly in a plot by plot and layer by layer simple philosophy. 
-
-These set of functions are specially appropiate for exploratory data analysis in order to visualize main patterns in data.
-
-We must consider some important parameters for these functions:
-
-* graph devices
-
-* Global parameters
-
-## 7.3. Lattice 
-
-Implemented in lattice R library can be used for plotting panels for multiple plots in a somewhat nice format.
-
-## Getting started
+## 7.2. Getting started
 
 * [Base plotting](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._Data_Visualization.html).
 
 * [Categories](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._data_visualization_categories.html).
 
-## 7. Further lectures
+
+## 7.3. Further lectures
 
 * [R for Data Science](https://r4ds.had.co.nz/data-visualisation.html). Hadley Wickham book.
