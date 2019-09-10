@@ -58,7 +58,7 @@ We will revise the following points:
 
 * [Matrices](https://caramirezal.github.io//dataScienceCourse/Lecture_6.6_df_n_matrices_matrices.html). 
 
-* [Regular expressions](https://caramirezal.github.io//dataScienceCourse/Lecture_6.7_df_n_string_matching.html).
+* [Regular expressions](https://caramirezal.github.io//dataScienceCourse/Lecture_6.7_df_n_string_matching.html). Watch the [video](https://youtu.be/fESwuYfkTPs).
 
 ## 6.5. Programming practice
 
