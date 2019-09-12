@@ -14,7 +14,7 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * Lattice functions - Implemented in lattice R library can be used for plotting panels for multiple plots in a somewhat nice format. Lattice main goal is to define as many plots as possible in a easy manner.
 
-* Layered grammar (ggplot) - Implements a conceptual framework that combines aspects from built in and lattice functions, but also allows more complex plots. It is specially convinient for handling categories.
+* Grammar of graphics (ggplot) - Implements a conceptual framework that combines aspects from built in and lattice functions, but also allows more complex plots. It is specially convinient for handling categories.
 
 
 ## 7.2. Getting started
@@ -22,6 +22,8 @@ There are three main types of plotting systems which differs in the purpose but 
 * [Base plotting](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._Data_Visualization.html).
 
 * [Categories](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._data_visualization_categories.html).
+
+* [Grammar of graphics](https://caramirezal.github.io//dataScienceCourse/Lecture_7_data_vis_ggplot.html).
 
 
 ## 7.3. Further lectures
