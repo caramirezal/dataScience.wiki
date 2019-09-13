@@ -34,5 +34,6 @@ There are three main types of plotting systems which differs in the purpose but 
 
 ## 7.4. Practice 
 
+Go ahead to the following swirl modules:
 
 15: Base Graphics
