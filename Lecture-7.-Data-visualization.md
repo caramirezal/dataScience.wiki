@@ -32,6 +32,8 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * [Exploratory Data Analysis](http://sux13.github.io/DataScienceSpCourseNotes/4_EXDATA/Exploratory_Data_Analysis_Course_Notes.html#graphics-device). Coursera notes of the Data Science Course.
 
+* [Grammar of graphics](https://byrneslab.net/classes/biol607/readings/wickham_layered-grammar.pdf). Legendarious paper from Hadley Wickham introducing ggplot.
+
 ## 7.4. Practice 
 
 Go ahead to the following swirl modules:
