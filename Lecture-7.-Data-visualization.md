@@ -29,3 +29,10 @@ There are three main types of plotting systems which differs in the purpose but 
 ## 7.3. Further lectures
 
 * [R for Data Science](https://r4ds.had.co.nz/data-visualisation.html). Hadley Wickham book.
+
+* [Exploratory Data Analysis](http://sux13.github.io/DataScienceSpCourseNotes/4_EXDATA/Exploratory_Data_Analysis_Course_Notes.html#graphics-device). Coursera notes of the Data Science Course.
+
+## 7.4. Practice 
+
+
+15: Base Graphics
