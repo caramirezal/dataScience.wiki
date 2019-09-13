@@ -21,7 +21,7 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * [Base plotting](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._Data_Visualization.html).
 
-* [Categories](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._data_visualization_categories.html).
+* [Categories and lattice](https://caramirezal.github.io//dataScienceCourse/Lecture_7.1._data_visualization_categories.html).
 
 * [Grammar of graphics](https://caramirezal.github.io//dataScienceCourse/Lecture_7_data_vis_ggplot.html).
 
