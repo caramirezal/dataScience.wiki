@@ -6,13 +6,13 @@ Data mining is the process of automating data extraction from different sources.
 
 * Application programming interfaces (API) - Are set of routines created by developers of the target repositories or servers that you can call using a programming language (for example, java, python or R). 
 
-* Data bases - Although rare sometimes servers give open access for their data bases. These data bases are usually implemented in mysql or mongoDB.
+* Data bases - Although rare, sometimes servers give open access for their data bases. These data bases are usually implemented in mysql or mongoDB.
 
 * There are also combinations of the above-mentioned methods.
 
 ## 8.1. Data mining of Pubmed abstracts
 
-NCBI is one of the most important resources for diverse kind of data as for example genetic variations, nucleotides and protein sequences, and literature. Here, we will see a very simple method of data extraction that combines API conexion via Entrez programming utilities [e-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25500/#chapter1.Searching_a_Database) and Web formats parsing web formats in the form of html files into R. 
+NCBI is one of the most important resources for diverse kind of data as for example genetic variations, nucleotides and protein sequences, and literature. Here, we will see a very simple method of data extraction that combines API conexion via Entrez programming utilities ([e-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25500/#chapter1.Searching_a_Database)) and Web formats parsing web formats in the form of html files into R. 
 
 Our goal is to systematically extract publications from PubMed related to autism genetics.
 
