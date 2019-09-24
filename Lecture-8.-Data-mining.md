@@ -1,6 +1,6 @@
 ## 8. Data Mining
 
-Data mining is the process of automatiing data extraction from different sources. One of the main interesting examples came from systematically extracting data from the web or publicly available repositories. Web sources can be mined using the following methods:
+Data mining is the process of automating data extraction from different sources. One of the main interesting examples came from systematically extracting data from the web or publicly available repositories. Web sources can be mined using the following methods:
 
 * Web formats - Transfer formats like html, xml, json, etc are downloaded and/or parsed (loaded) from the target web source to be processed for data extraction.
 
