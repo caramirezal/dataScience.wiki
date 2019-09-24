@@ -12,7 +12,7 @@ Data mining is the process of automatiing data extraction from different sources
 
 ## 8.1. Data mining of Pubmed abstracts
 
-NCBI is one of the most important resources for diverse kind of data as for example genetic variations, nucleotides and protein sequences, and literature. Here, we will see a very simple method of data extraction that combines API conexion via Entrez programming utilities [e-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25500/) and Web formats parsing web formats in the form of html files into R. 
+NCBI is one of the most important resources for diverse kind of data as for example genetic variations, nucleotides and protein sequences, and literature. Here, we will see a very simple method of data extraction that combines API conexion via Entrez programming utilities [e-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25500/#chapter1.Searching_a_Database) and Web formats parsing web formats in the form of html files into R. 
 
 Our goal is to systematically extract publications from PubMed related to autism genetics.
 
@@ -32,9 +32,9 @@ This algorithm is sketched in this [script](https://github.com/caramirezal/dataS
 
 * [Coursera notes](http://sux13.github.io/DataScienceSpCourseNotes/3_GETDATA/Getting_and_Cleaning_Data_Course_Notes.html#reading-xml). Getting data section provides methods for parsing xml and html formats into R.
 
-* [e-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/). Official NCBI documentation of e-utilities.
+* [e-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25500/#chapter1.Searching_a_Database). Official NCBI documentation of e-utilities on how to construct queries to PubMed.
 
-* [NCBI download](https://www.ncbi.nlm.nih.gov/home/download/). NCBI full documentation of how to download all the data stored in their repositories.
+* [NCBI download](https://www.ncbi.nlm.nih.gov/home/download/). NCBI full documentation on how to download all the data stored in their repositories.
 
 
 
