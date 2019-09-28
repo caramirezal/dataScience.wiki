@@ -25,6 +25,8 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * [Grammar of graphics](https://caramirezal.github.io//dataScienceCourse/Lecture_7_data_vis_ggplot.html). Watch the [video](https://www.youtube.com/watch?v=aFydbgVZ2Pg&t=37s).
 
+* [Dates and times](https://caramirezal.github.io//dataScienceCourse/Lecture-7.-Data-visualization---Dates-and-times.html).
+
 
 ## 7.3. Further lectures
 
