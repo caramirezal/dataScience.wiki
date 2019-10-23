@@ -27,6 +27,8 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * [Dates and times](https://caramirezal.github.io//dataScienceCourse/Lecture-7.-Data-visualization---Dates-and-times.html).
 
+* [Plotting dynamics with curve trends](https://caramirezal.github.io//dataScienceCourse/Lecture-7.-Data-visualization---Points.html).
+
 
 ## 7.3. Further lectures
 
