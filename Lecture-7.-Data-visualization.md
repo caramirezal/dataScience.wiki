@@ -29,6 +29,8 @@ There are three main types of plotting systems which differs in the purpose but 
 
 * [Plotting dynamics with curve trends](https://caramirezal.github.io//dataScienceCourse/Lecture-7.-Data-visualization---Points.html).
 
+* [Histograms (and facets)](https://caramirezal.github.io//dataScienceCourse/Lecture_7_data_vis_Histograms.html).
+
 
 ## 7.3. Further lectures
 
