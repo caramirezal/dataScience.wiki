@@ -24,4 +24,6 @@
 
 **Other useful sources**
 
+* [Good Marckdown post](https://holtzy.github.io/Pimp-my-rmd/#white_space_around_img). Post by Yan Holtz about marckdown tips and tricks.
+
 * [Symbol names](https://coolefriend.com/know-names-of-symbols-in-your-computer-keyboard/). List of keyboard and symbol names.
