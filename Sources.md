@@ -10,6 +10,8 @@
 
 * [Bookdown: Authoring Books and technical reports with R](https://bookdown.org/yihui/bookdown/). By Yihui Xie, explain how to create books using R marckdown.
 
+* [The definitive Guide](https://bookdown.org/yihui/rmarkdown/). R marckdown definitive guide.
+
 **Databases**
 
 * [Mortality in Mexico](https://www.inegi.org.mx/programas/mortalidad/default.html#Metadatos). From the National Institute of Statistics and Geography of Mexico. Available information related to mortality records. 
