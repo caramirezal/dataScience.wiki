@@ -10,6 +10,8 @@
 
 * [Network visualization tutorial](http://kateto.net/netscix2016). Very good tutorial on network definition and visualization using R and iGraph.
 
+* [ATAC-Seq tutorial](https://yiweiniu.github.io/blog/2019/03/ATAC-seq-data-analysis-from-FASTQ-to-peaks/). Nice brief introduction to ATAC-Seq data analysis full of links to further references.
+
 
 ### Tools
 
