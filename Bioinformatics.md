@@ -37,6 +37,8 @@
 
 * [Recon 2.2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896983/). A tool for reconstructing human metabolism models.
 
+* [kb-python](https://www.kallistobus.tools). A Kallisto wrapper written in python.
+
 ### Academic and research topics
 
 * [Tips for starting a PhD](https://www.nature.com/articles/d41586-018-07332-x) without getting nuts. Written by Lucy A. Taylor.
