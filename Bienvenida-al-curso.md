@@ -10,6 +10,8 @@ Temario:
 
  * El lenguaje R
 
+   * RStudio
+
  * Elementos básicos
 
  * Funciones
@@ -20,7 +22,25 @@ Temario:
 
  * Rmarkdown
 
+ * Servidores
+
+    * Ambientes (Conda)
+
+ * Apertura y reproducibilidad en bioinformática
+   
+    * Control de versiones (Git)
+
+    * Pipelines (Snakemake)
+
+    * Contenedores (Docker)
+
  * Procesamiento de datos genómicos
+
+    * Alineamiento
+
+    * Control de calidad
+
+    * Cuantificación de sequencias
 
  * Single cell RNA Seq analysis
 
